@@ -1,11 +1,14 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    // Legal update PDFs are listed at request time via fs.readdir(public/legal-updates/<lang>).
+    // Legal update PDFs live in content/legal-updates/<lang> (not public/, so they can't be
+    // downloaded without the email gate) and are read at request time via fs.
     // Without this, Vercel's function bundler can exclude that dir since it's only referenced dynamically.
     experimental: {
         outputFileTracingIncludes: {
-            "/[lang]/legal-updates": ["./public/legal-updates/**/*"],
-            "/[lang]/legal-updates/page": ["./public/legal-updates/**/*"],
+            "/[lang]/legal-updates": ["./content/legal-updates/**/*"],
+            "/[lang]/legal-updates/page": ["./content/legal-updates/**/*"],
+            "/api/guides/download": ["./content/legal-updates/**/*"],
+            "/api/guides/download/route": ["./content/legal-updates/**/*"],
         },
     },
     images: {
@@ -31,7 +34,11 @@ const nextConfig = {
         return [
             { source: "/am", destination: "/hy", permanent: true },
             { source: "/am/:path*", destination: "/hy/:path*", permanent: true },
-            { source: "/legal-updates/am/:file*", destination: "/legal-updates/hy/:file*", permanent: true },
+            // PDFs used to be public at /legal-updates/<lang>/<file>.pdf. They're now behind the
+            // email form, so old links land on the guides page instead. Temporary, not permanent,
+            // so browsers don't cache it forever.
+            { source: "/legal-updates/am/:file*", destination: "/hy/legal-updates", permanent: false },
+            { source: "/legal-updates/:lang(en|ru|hy)/:file*", destination: "/:lang/legal-updates", permanent: false },
             { source: "/sitemap/am.xml", destination: "/sitemap/hy.xml", permanent: true },
         ];
     },

@@ -54,6 +54,6 @@ export function middleware(request: NextRequest) {
 export const config = {
     matcher: [
         // Skip internal paths, real files in /public, and metadata routes (robots.txt, /sitemap/<lang>.xml)
-        "/((?!api|_next/static|_next/image|__nextjs|favicon\\.ico|favicon\\.png|logo\\.jpg|images/|logo-images/|legal-updates/.+\\.pdf|robots\\.txt|sitemap/).*)",
+        "/((?!api|_next/static|_next/image|__nextjs|favicon\\.ico|favicon\\.png|logo\\.jpg|images/|logo-images/|robots\\.txt|sitemap/).*)",
     ],
 };

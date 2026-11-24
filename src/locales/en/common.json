@@ -515,6 +515,22 @@
     "btn_download_article": "Download Article",
     "back_to_legal_updates": "Back to Legal Updates",
     "all_legal_updates": "All Legal Updates",
+    "guide_form_desc": "Enter your email and we'll send you a download link for this guide.",
+    "guide_form_consent": "I'd also like to receive legal updates and news from Retrieve (optional).",
+    "guide_form_submit": "Send me the guide",
+    "guide_form_privacy": "We'll use your email to send this guide. See our",
+    "guide_form_close": "Close",
+    "guide_form_success_title": "Check your inbox",
+    "guide_form_success": "We've emailed you a download link. If you don't see it in a few minutes, check your spam folder.",
+    "guide_form_invalid_email": "Please enter a valid email address.",
+    "guide_form_error": "Something went wrong. Please try again or email us at info@retrieve.am.",
+    "guide_link_expired": "That download link has expired. Choose the guide below and we'll email you a new one.",
+    "guide_link_invalid": "That download link isn't valid. Choose the guide below and we'll email you a new one.",
+    "guide_email_subject": "Your guide: {{title}}",
+    "guide_email_intro": "Thank you for your interest. Here is the guide you requested:",
+    "guide_email_button": "Download the guide",
+    "guide_email_expiry": "This link is valid for {{days}} days. After that, you can request a new one on our website.",
+    "guide_email_footer": "You received this email because this address was entered to download a guide on retrieve.am.",
     "legal_update_read_min": "min read",
     "have_legal_questions": "Have legal questions?",
     "have_legal_questions_desc": "Our experts are ready to help you navigate complex legal and tax matters.",
@@ -881,7 +897,7 @@
         "immigration-residence-services": {
             "title": "Immigration & Residency Services",
             "hero_title": "Immigration Services in Armenia",
-            "hero_desc": "Retrieve Legal & Tax handles the full Armenian immigration process for individuals and businesses - including visas, work permits, residency permits, and citizenship applications. We manage documentation, communicate with Armenian authorities, and ensure full compliance from initial application through every renewal.",
+            "hero_desc": "Retrieve Legal & Tax law firm handles the full Armenian immigration process for individuals and businesses - including visas, work permits, residency permits, and citizenship applications. We manage documentation, communicate with Armenian authorities, and ensure full compliance from initial application through every renewal.",
             "hero_btn": "Get Consultation",
             "intro_title": "Immigration Law and Relocation in Armenia",
             "intro_lead": "Armenia is becoming an increasingly attractive destination for entrepreneurs, professionals, investors, and digital nomads.",
@@ -894,12 +910,11 @@
                     "title": "Business & Investor Visas",
                     "body": [
                         "We assist entrepreneurs, executives, and professionals in obtaining entry and multi-entry business visas for short-term or long-term stays in Armenia.",
-                        "Armenia offers e-visas and visa-free or visa-on-arrival access to citizens of many countries, depending on nationality. However, business-related activities - especially longer stays, recurring visits, or work-related engagement - may require the appropriate visa category to ensure full compliance with Armenian immigration rules.",
-                        "We advise on the correct visa type, prepare supporting documentation such as invitation letters and company registration evidence, and ensure your application reflects the actual purpose of your visit."
+                        "Armenia offers e-visas and visa-free or visa-on-arrival access to citizens of many countries, depending on nationality. However, business-related activities - especially longer stays, recurring visits, or work-related engagement - may require the appropriate visa category to ensure full compliance with Armenian immigration rules."
                     ],
                     "included": [
                         "Visa category assessment and selection",
-                        "Preparation of invitation letters and supporting documents",
+                        "Preparation of supporting documents",
                         "Application submission and tracking",
                         "Advice on extensions and re-entry conditions"
                     ]
@@ -921,13 +936,13 @@
                     "title": "Residency Permits",
                     "body": [
                         "We help clients obtain temporary and permanent residency in Armenia, including options for investors, digital nomads, and long-term residents.",
-                        "Armenian residency permits allow foreign nationals to live in Armenia legally for extended periods. Temporary residency is granted for 1 year and is renewable; permanent residency can be applied for after 3 consecutive years of temporary residency. To qualify for a permanent resident card in Armenia, a foreign national must meet one or more of the following grounds: family-based eligibility, business and economic residency, Armenian national origin, or other compelling personal circumstances."
+                        "Armenian residency permits allow foreign nationals to live in Armenia legally for extended periods. Temporary residency is granted for 1 year and is renewable; permanent residency can be applied for after 3 consecutive years of temporary residency. To qualify for a permanent resident card in Armenia, a foreign national must meet one or more of the following grounds: family-based eligibility, Armenian national or other compelling personal circumstances."
                     ],
                     "included": [
                         "Eligibility assessment and grounds selection",
                         "Full document preparation, translation, and notarization",
-                        "Application submission to the Police Passport Department",
-                        "Residence card assistance upon approval",
+                        "Application submission",
+                        "Residence card (կացության քարտ) assistance upon approval",
                         "Annual renewal reminders and re-application management"
                     ]
                 },
@@ -956,19 +971,6 @@
                         "Coordinated submission for all applicants",
                         "Dependent residence card assistance upon approval"
                     ]
-                },
-                {
-                    "title": "Investment Residency",
-                    "body": [
-                        "Fast-track residency pathways tied to qualifying real estate or business investment in Armenia.",
-                        "Investors who make a qualifying investment in Armenia can apply for residency on investment grounds, which typically offers a more streamlined pathway than standard residency. Qualifying investments include purchasing real estate above a certain value threshold or registering and capitalizing a business in Armenia. Thresholds and qualifying criteria are assessed case by case - the structuring of the investment matters as much as the amount."
-                    ],
-                    "included": [
-                        "Investment structuring advice for residency eligibility",
-                        "Coordination with notaries and property or company registrars",
-                        "Full residency application on investment grounds",
-                        "Guidance on maintaining qualifying investment status"
-                    ]
                 }
             ],
             "cta_services_title": "Looking to obtain Armenian citizenship or residency?",
@@ -987,7 +989,7 @@
                 },
                 {
                     "title": "Submission & tracking",
-                    "desc": "We submit directly to the relevant Armenian authorities (Migration Service, Ministry of Foreign Affairs, or Police Passport Department) and monitor progress on your behalf."
+                    "desc": "We submit directly to the relevant Armenian authorities (Migration Service or Ministry of Foreign Affairs) and monitor progress on your behalf."
                 },
                 {
                     "title": "Approval & issuance",

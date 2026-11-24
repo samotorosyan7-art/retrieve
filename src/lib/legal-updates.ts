@@ -3,11 +3,19 @@ import path from "path";
 
 export interface LegalUpdatePDF {
     title: string;
-    pdfLink: string;
+    lang: string;
+    file: string;
 }
 
 const SUPPORTED_LANGS = ["en", "ru", "hy"] as const;
-const LEGAL_UPDATES_DIR = path.join(process.cwd(), "public", "legal-updates");
+
+// Kept outside public/ on purpose: guides are only handed out through
+// /api/guides/download with a signed link that is emailed to the visitor.
+export const LEGAL_UPDATES_DIR = path.join(process.cwd(), "content", "legal-updates");
+
+export function resolveLang(lang: string): string {
+    return (SUPPORTED_LANGS as readonly string[]).includes(lang) ? lang : "en";
+}
 
 // Explicit display titles per file, in the order they should appear on the page.
 // Any PDF dropped into a language folder without an entry here falls back to a
@@ -36,10 +44,10 @@ function fileNameToTitle(fileName: string): string {
 }
 
 /**
- * Reads legal update PDFs bundled with the project from public/legal-updates/<lang>.
+ * Reads legal update PDFs bundled with the project from content/legal-updates/<lang>.
  */
 export async function getLegalUpdatesPDFs(lang: string): Promise<LegalUpdatePDF[]> {
-    const resolvedLang = (SUPPORTED_LANGS as readonly string[]).includes(lang) ? lang : "en";
+    const resolvedLang = resolveLang(lang);
     const dir = path.join(LEGAL_UPDATES_DIR, resolvedLang);
     const titles = CUSTOM_TITLES[resolvedLang] || {};
     const order = Object.keys(titles);
@@ -50,19 +58,28 @@ export async function getLegalUpdatesPDFs(lang: string): Promise<LegalUpdatePDF[
             .filter((file) => file.toLowerCase().endsWith(".pdf"))
             .map((file) => ({
                 title: titles[file] || fileNameToTitle(file),
-                pdfLink: `/legal-updates/${resolvedLang}/${encodeURIComponent(file)}`,
-                _file: file,
+                lang: resolvedLang,
+                file,
             }))
             .sort((a, b) => {
-                const ai = order.indexOf(a._file);
-                const bi = order.indexOf(b._file);
+                const ai = order.indexOf(a.file);
+                const bi = order.indexOf(b.file);
                 if (ai === -1 && bi === -1) return a.title.localeCompare(b.title);
                 if (ai === -1) return 1;
                 if (bi === -1) return -1;
                 return ai - bi;
-            })
-            .map(({ title, pdfLink }) => ({ title, pdfLink }));
+            });
     } catch {
         return [];
     }
+}
+
+/**
+ * Looks up a guide by language and exact file name. Only files actually present in the
+ * language folder match, so a crafted file name can't escape the directory.
+ */
+export async function findLegalUpdatePDF(lang: string, file: string): Promise<LegalUpdatePDF | null> {
+    if (!(SUPPORTED_LANGS as readonly string[]).includes(lang)) return null;
+    const pdfs = await getLegalUpdatesPDFs(lang);
+    return pdfs.find((pdf) => pdf.file === file) ?? null;
 }

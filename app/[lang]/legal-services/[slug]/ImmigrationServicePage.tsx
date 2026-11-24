@@ -9,7 +9,6 @@ import {
     Home,
     Flag,
     Users,
-    TrendingUp,
     CheckCircle2,
     ChevronDown,
     ArrowRight,
@@ -22,7 +21,7 @@ const dictionaries = {
 } as const;
 
 // Icons cycle through the service cards in the order they appear.
-const SERVICE_ICONS = [Plane, Briefcase, Home, Flag, Users, TrendingUp];
+const SERVICE_ICONS = [Plane, Briefcase, Home, Flag, Users];
 
 interface ServiceCard {
     title: string;
