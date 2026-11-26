@@ -40,6 +40,12 @@ const nextConfig = {
             { source: "/legal-updates/am/:file*", destination: "/hy/legal-updates", permanent: false },
             { source: "/legal-updates/:lang(en|ru|hy)/:file*", destination: "/:lang/legal-updates", permanent: false },
             { source: "/sitemap/am.xml", destination: "/sitemap/hy.xml", permanent: true },
+            // Old crypto article replaced by a new, fuller guide.
+            {
+                source: "/en/blog/cryptocurrency-regulation-in-armenia-current-legal-landscape-and-future-prospects",
+                destination: "/en/blog/crypto-regulations-in-armenia-a-complete-legal-guide",
+                permanent: true,
+            },
         ];
     },
     async headers() {
