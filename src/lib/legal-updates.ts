@@ -22,15 +22,18 @@ export function resolveLang(lang: string): string {
 // title derived from its filename.
 const CUSTOM_TITLES: Record<string, Record<string, string>> = {
     en: {
+        "Armenia_Residence_Platform_Guide.pdf": "RESIDENCE STATUS IN ARMENIA: THE NEW APPLICATION PLATFORM",
         "Banking-and-Finance-in-Armenia.pdf": "BANKING AND FINANCE IN ARMENIA: LEGAL FRAMEWORK FOR INTERNATIONAL CLIENTS",
         "IP-and-Trademarks-2.pdf": "PROTECTING YOUR INTELLECTUAL PROPERTY IN ARMENIA: WHAT YOU NEED TO KNOW",
         "Key Amendments to Armenia’s Law on Foreigners.pdf": "KEY AMENDMENTS TO ARMENIA’S LAW ON FOREIGNERS",
     },
     ru: {
+        "Статус резидента в Армении.pdf": "СТАТУС РЕЗИДЕНТА В АРМЕНИИ: НОВАЯ ПЛАТФОРМА ПОДАЧИ",
         "IT-Sector-Support_Rus.pdf": "ГОСУДАРСТВЕННАЯ ПОДДЕРЖКА, ПРЕДОСТАВЛЯЕМАЯ ВЫСОКОТЕХНОЛОГИЧНОМУ СЕКТОРУ",
         "Ключевые поправки.pdf": "КЛЮЧЕВЫЕ ПОПРАВКИ К ЗАКОНУ АРМЕНИИ ОБ ИНОСТРАНЦАХ",
     },
     hy: {
+        "Կացության_կարգավիճակը_Հայաստանում.pdf": "ԿԱՑՈՒԹՅԱՆ ԿԱՐԳԱՎԻՃԱԿԸ ՀԱՅԱՍՏԱՆՈՒՄ. ԴԻՄՈՒՄՆԵՐԻ ՆՈՐ ՀԱՐԹԱԿ",
         "IT-Sector-Support_Arm-3.pdf": "ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱՆԵՐԻ ՈԼՈՐՏԻՆ ՏՐԱՄԱԴՐՎՈՂ ՊԵՏԱԿԱՆ ԱՋԱԿՑՈՒԹՅՈՒՆ",
         "Օտարերկրացիների_մասին_ՀՀ_օրենքի_հիմնական_փոփոխությունները.pdf": "«ՕՏԱՐԵՐԿՐԱՑԻՆԵՐԻ ՄԱՍԻՆ» ՀՀ ՕՐԵՆՔԻ ՀԻՄՆԱԿԱՆ ՓՈՓՈԽՈՒԹՅՈՒՆՆԵՐԸ",
     },
