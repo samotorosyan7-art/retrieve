@@ -141,7 +141,7 @@ export default function ImmigrationServicePage({ lang }: { lang: string }) {
                                         >
                                             {firmName}
                                         </Link>
-                                        {" "}
+                                        {"  "}
                                         {parts.slice(1).join(firmName).trimStart()}
                                     </>
                                 );
