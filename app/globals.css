@@ -135,9 +135,16 @@ body {
   text-decoration: none !important;
 }
 
-/* Blog post body links — no underline in default or hover state */
+/* Blog post body links — no underline in default or hover state, so they are
+   set apart from body text by the brand color instead */
 .blog-content a {
+  color: #005CB9 !important;
+  font-weight: 600;
   text-decoration: none !important;
+}
+
+.blog-content a:hover {
+  color: #004a94 !important;
 }
 
 /* Modern Text Wrapping & Hyphenation — Disabled due to issues with AM/RU */
