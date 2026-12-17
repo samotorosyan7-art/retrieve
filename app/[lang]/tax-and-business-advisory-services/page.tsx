@@ -24,7 +24,6 @@ const dictionaries = {
     hy: hyCommon,
 } as const;
 
-const HERO_IMAGE = "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2349-scaled.jpg";
 const ROOF_IMAGE = "https://wp.retrieve.am/wp-content/uploads/2026/04/Law-Firm-in-Yerevan.jpg";
 
 // Card photos, in the same order as services_cards in the locale files.
@@ -130,50 +129,44 @@ export default async function TaxAdvisoryServicesPage({ params }: { params: Prom
             />
 
             {/* ── Hero ── */}
-            <section className="container mx-auto px-4 md:px-8 pt-36 pb-8 md:pb-12">
-                <Breadcrumbs
-                    items={[{ label: (t as any).cat_tax_advisory_services || c.hero_title }]}
-                    theme="light"
-                    className="mb-8"
-                />
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-                    <div className="space-y-6">
-                        <h1 className="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+            <div className="container mx-auto px-4 md:px-8 pt-36 pb-6">
+                <div className="relative bg-gradient-to-br from-[#003D7A] via-[#005CB9] to-[#0070DB] rounded-[2rem] overflow-hidden shadow-xl pt-8 pb-14 px-6 md:pt-10 md:pb-20 md:px-12 text-white">
+                    <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-white/5 blur-3xl pointer-events-none" />
+                    <div className="absolute bottom-0 left-1/4 w-80 h-80 rounded-full bg-white/5 blur-3xl pointer-events-none" />
+
+                    <Breadcrumbs
+                        className="relative z-10"
+                        items={[{ label: (t as any).cat_tax_advisory_services || c.hero_title }]}
+                    />
+
+                    <div className="max-w-5xl mx-auto relative z-10 space-y-6 text-center">
+                        <h1 className="text-3xl md:text-[52px] font-extrabold tracking-tight leading-tight">
                             {c.hero_title}
                         </h1>
-                        <p className="text-gray-600 font-medium text-base md:text-lg leading-relaxed">
+                        <p className="text-blue-100 text-sm md:text-base lg:text-lg font-medium leading-relaxed max-w-4xl mx-auto">
                             {c.hero_desc}
                         </p>
                         <div className="pt-2">
                             <Link
                                 href="/contact"
-                                className="inline-block bg-[#005CB9] hover:bg-[#004791] text-white font-bold text-sm md:text-base rounded-full px-8 py-4 transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 duration-200"
+                                className="inline-block bg-white text-[#005CB9] hover:bg-gray-50 font-bold text-sm md:text-base rounded-full px-8 py-4 transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 duration-200"
                             >
                                 {c.hero_btn}
                             </Link>
                         </div>
-                        <ul className="space-y-2.5 pt-2">
+                        <ul className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-8 gap-y-2.5 pt-2">
                             {c.hero_points.map((point, i) => (
-                                <li key={i} className="flex items-center gap-2.5 text-gray-700 font-semibold text-sm md:text-base">
-                                    <Check size={18} strokeWidth={3} className="text-[#005CB9] shrink-0" />
+                                <li key={i} className="flex items-center gap-2.5 text-white font-semibold text-sm md:text-base">
+                                    <span className="bg-white/15 rounded-full p-1 shrink-0">
+                                        <Check size={14} strokeWidth={3.5} />
+                                    </span>
                                     {point}
                                 </li>
                             ))}
                         </ul>
                     </div>
-                    <div className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden shadow-xl bg-gray-100">
-                        <Image
-                            src={HERO_IMAGE}
-                            alt={c.hero_title}
-                            fill
-                            priority
-                            quality={90}
-                            className="object-cover object-center"
-                            sizes="(max-width: 1024px) 100vw, 50vw"
-                        />
-                    </div>
                 </div>
-            </section>
+            </div>
 
             {/* ── Section 1: Services ── */}
             <section className="container mx-auto px-4 md:px-8 py-12 md:py-16">
