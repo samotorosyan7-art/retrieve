@@ -1144,5 +1144,152 @@
             "cta_journey_desc": "Our IP lawyers are ready to support your brand, inventions, and creative assets at every stage.",
             "cta_journey_btn": "Contact Us Today"
         }
+    },
+    "tax_advisory_page": {
+        "hero_title": "Tax & Business Advisory Services in Armenia",
+        "hero_desc": "Accountants, tax advisors and lawyers in one Yerevan team. We keep your books compliant, plan your taxes, defend you in tax audits and support your deals, so you deal with one firm instead of three.",
+        "hero_btn": "Schedule A Consultation",
+        "hero_points": [
+            "Work in English, Armenian and Russian",
+            "Reply within one business day"
+        ],
+        "services_title": "Tax and business advisory services we provide",
+        "services_intro": "Retrieve Legal & Tax brings together experienced advisors across accounting, tax planning, corporate finance, and M&A advisory. Whether you are a startup, growing business, or individual, we deliver tailored financial solutions that keep you compliant, competitive, and positioned for long-term growth.",
+        "best_for_label": "Best for:",
+        "services_cards": [
+            {
+                "title": "Accounting & Bookkeeping",
+                "desc": "Outsourced accounting under Armenian accounting standards and IFRS, from first transaction to annual statements.",
+                "items": [
+                    "Monthly bookkeeping and ledgers",
+                    "Payroll, income tax and social payments",
+                    "Tax returns and e-invoicing",
+                    "Financial statements, audit-ready",
+                    "Clean-up of backlog records"
+                ],
+                "best_for": "startups, SMEs, foreign-owned companies",
+                "link_text": "See accounting services",
+                "href": "/tax-and-business-advisory-services/accounting-bookkeeping"
+            },
+            {
+                "title": "Tax Advisory",
+                "desc": "Tax planning and compliance advice, with lawyers who can represent you before the State Revenue Committee and in court.",
+                "items": [
+                    "Tax regime choice and planning",
+                    "VAT, customs and refunds",
+                    "Transfer pricing and treaties",
+                    "Tax health checks",
+                    "Audit defence and tax disputes"
+                ],
+                "best_for": "growing and cross-border businesses",
+                "link_text": "See tax advisory in Armenia",
+                "href": "/tax-and-business-advisory-services/tax-advisory"
+            },
+            {
+                "title": "Corporate Finance Advisory",
+                "desc": "Numbers that investors, banks and boards accept, built by people who know Armenian law and tax.",
+                "items": [
+                    "Business valuation",
+                    "Financial models and business plans",
+                    "Debt and equity fundraising",
+                    "Cash-flow and working capital",
+                    "Investor-ready reporting"
+                ],
+                "best_for": "founders raising capital, CFOs",
+                "link_text": "See corporate finance advisory",
+                "href": "/tax-and-business-advisory-services/corporate-finance-advisory"
+            },
+            {
+                "title": "M&A Advising",
+                "desc": "Buy-side and sell-side support, from first look to post-deal integration, with legal and tax under one roof.",
+                "items": [
+                    "Financial, tax and legal due diligence",
+                    "Deal structuring",
+                    "SPA and shareholder agreements",
+                    "Competition clearance",
+                    "Post-merger integration"
+                ],
+                "best_for": "investors, acquirers, sellers",
+                "link_text": "See M&A advisory",
+                "href": "/tax-and-business-advisory-services/ma-advising"
+            }
+        ],
+        "clients_title": "Who We Work With",
+        "clients_intro": "Each client type has different deadlines, regimes and risks. Find yours.",
+        "clients_cards": [
+            {
+                "title": "Startups and foreign founders",
+                "desc": "Company registration, tax ID, bank account and accounting set up from day one. We report in English, so you can run your Armenian company from anywhere."
+            },
+            {
+                "title": "IT and tech companies",
+                "desc": "Advice on the tax incentives available to IT companies, payroll for development teams, and VAT on services exported to foreign clients."
+            },
+            {
+                "title": "Small and medium-sized businesses",
+                "desc": "Help choosing between turnover tax and the general regime, monthly filings on time, and a clear monthly view of your cash and profit."
+            },
+            {
+                "title": "International companies operating in Armenia",
+                "desc": "Accounting and reporting for subsidiaries, branches and representative offices, plus transfer pricing, tax treaties and group reporting."
+            },
+            {
+                "title": "Investors and acquirers",
+                "desc": "Financial, tax and legal due diligence, business valuation and tax-efficient deal structures for investing in Armenia."
+            },
+            {
+                "title": "Individuals and private entrepreneurs",
+                "desc": "Tax residency, annual income declarations and full accounting for private entrepreneurs."
+            }
+        ],
+        "roof_title": "Lawyers and Accountants Under One Roof",
+        "roof_desc": "Most accounting firms stop at the tax return. Most law firms do not keep books. Retrieve does both, so when a tax question turns into a legal one, you do not have to brief a new firm.",
+        "process_title": "How We Work With You",
+        "process_steps": [
+            {
+                "title": "Initial Consultation",
+                "desc": "We learn about your business, objectives and current challenges to understand where our expertise can help."
+            },
+            {
+                "title": "Assessment",
+                "desc": "We review your business structure, financial position and relevant tax or regulatory requirements to identify priorities and potential risks."
+            },
+            {
+                "title": "Tailored Proposal",
+                "desc": "We prepare a proposal outlining the recommended scope of services, key deliverables, timelines and fees."
+            },
+            {
+                "title": "Engagement & Ongoing Support",
+                "desc": "Once the engagement begins, we work with your team to deliver the agreed services and provide ongoing support as your business needs evolve."
+            }
+        ],
+        "faqs_title": "Frequently Asked Questions",
+        "faqs": [
+            {
+                "question": "What tax and business advisory services does Retrieve provide in Armenia?",
+                "answer": "Retrieve Legal & Tax provides a range of tax and business advisory services in Armenia, including accounting and bookkeeping, tax advisory, corporate finance advisory, and mergers and acquisitions (M&A) support. We help businesses manage their financial and tax obligations, make informed decisions and address their business needs."
+            },
+            {
+                "question": "Do I need a local accountant for my Armenian company?",
+                "answer": "In practice, yes. Every company must keep books in Armenian dram and file monthly and annual returns through the State Revenue Committee's online system. An outsourced accountant is usually cheaper than a full-time hire."
+            },
+            {
+                "question": "Can I run my Armenian company remotely?",
+                "answer": "Yes. We handle filings, payroll and correspondence with the authorities, and send you reports in English. Some banking and registration steps may need a power of attorney."
+            },
+            {
+                "question": "Can you represent us in a tax audit or dispute?",
+                "answer": "Yes. As a law firm, we represent clients during State Revenue Committee inspections, in administrative appeals and in court. See Tax Law & Compliance.",
+                "link_text": "Tax Law & Compliance",
+                "link_href": "/legal-services/tax-law-compliance"
+            },
+            {
+                "question": "Which languages and software do you work with?",
+                "answer": "We work in English, Armenian and Russian, and keep books in 1C / ArmSoft / Xero / QuickBooks."
+            }
+        ],
+        "cta_title": "Let's discuss your business needs",
+        "cta_desc": "Speak with our team about accounting, tax, corporate finance or M&A support in Armenia.",
+        "cta_btn": "Contact Us"
     }
 }
