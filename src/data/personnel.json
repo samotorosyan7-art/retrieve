@@ -90,14 +90,6 @@
         "link": "https://wp.retrieve.am/personnel/papin-karapetyan/"
       },
       {
-        "id": "team-mikayel-sargsyan",
-        "name": "Mikayel Sargsyan",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "link": "https://wp.retrieve.am/personnel/mikayel-sargsyan/"
-      },
-      {
         "id": "team-yeghishe-manukyan",
         "name": "Yeghishe Manukyan",
         "position": "Tax Specialist",
@@ -202,14 +194,6 @@
         "image": "https://wp.retrieve.am/wp-content/uploads/2026/09/IMG_1699-scaled.jpg",
         "imageAlt": "",
         "link": "https://wp.retrieve.am/ru/personnel/papin-karapetyan/"
-      },
-      {
-        "id": "team-mikayel-sargsyan",
-        "name": "Микаел Саргсян",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "link": "https://wp.retrieve.am/ru/personnel/mikayel-sargsyan/"
       },
       {
         "id": "team-yeghishe-manukyan",
@@ -318,14 +302,6 @@
         "link": "https://wp.retrieve.am/am/personnel/papin-karapetyan/"
       },
       {
-        "id": "team-mikayel-sargsyan",
-        "name": "Միքայել Սարգսյան",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "link": "https://wp.retrieve.am/am/personnel/mikayel-sargsyan/"
-      },
-      {
         "id": "team-yeghishe-manukyan",
         "name": "Եղիշե Մանուկյան",
         "position": "Tax Specialist",
@@ -345,25 +321,6 @@
   },
   "profiles": {
     "en": {
-      "mikayel-sargsyan": {
-        "name": "Mikayel Sargsyan",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "biography": "<div class=\"elementor-element elementor-element-b72c953 elementor-widget elementor-widget-text-editor\" data-id=\"b72c953\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n<div class=\"elementor-widget-container\">\n<p class=\"p1\">Mikayel Sargsyan is a tax and accounting professional specializing in business taxation, financial reporting, and advisory services for small and medium-sized businesses. He works closely with clients to improve tax compliance, optimize financial processes, and support strategic decision-making through accurate financial information.</p>\n</div>\n</div><p class=\"p1\">His experience includes corporate accounting, tax planning, bookkeeping oversight, financial statement preparation, and advisory services across a wide range of industries. Mikayel combines technical accounting knowledge with practical business insight to help organizations navigate complex financial and tax matters.</p>\n<p class=\"p1\">In addition to his tax and accounting work, he has extensive experience in audit and finance leadership roles, providing clients with a comprehensive understanding of financial operations and regulatory requirements.</p>",
-        "practiceAreas": [
-          "Accounting & Bookkeeping",
-          "Tax Compliance",
-          "Financial Reporting",
-          "Audit Support",
-          "Tax Filings",
-          "Management Reporting"
-        ],
-        "email": "mikayel.sargsyan@retrieve.am",
-        "phone": "+374 41 777 332",
-        "linkedin": "https://www.linkedin.com/company/retrievelegal/",
-        "education": []
-      },
       "nanar-siravyan": {
         "name": "Nanar Siravyan",
         "position": "Office Manager & HR",
@@ -580,25 +537,6 @@
       }
     },
     "ru": {
-      "mikayel-sargsyan": {
-        "name": "Микаел Саргсян",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "biography": "<div class=\"elementor-element elementor-element-b72c953 elementor-widget elementor-widget-text-editor\" data-id=\"b72c953\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n<div class=\"elementor-widget-container\">\n<p class=\"p1\">Mikayel Sargsyan is a tax and accounting professional specializing in business taxation, financial reporting, and advisory services for small and medium-sized businesses. He works closely with clients to improve tax compliance, optimize financial processes, and support strategic decision-making through accurate financial information.</p>\n</div>\n</div><p class=\"p1\">His experience includes corporate accounting, tax planning, bookkeeping oversight, financial statement preparation, and advisory services across a wide range of industries. Mikayel combines technical accounting knowledge with practical business insight to help organizations navigate complex financial and tax matters.</p>\n<p class=\"p1\">In addition to his tax and accounting work, he has extensive experience in audit and finance leadership roles, providing clients with a comprehensive understanding of financial operations and regulatory requirements.</p>",
-        "practiceAreas": [
-          "Бухгалтерия и учёт",
-          "Tax Compliance",
-          "Financial Reporting",
-          "Audit Support",
-          "Tax Filings",
-          "Management Reporting"
-        ],
-        "email": "mikayel.sargsyan@retrieve.am",
-        "phone": "+374 41 777 332",
-        "linkedin": "https://www.linkedin.com/company/retrievelegal/",
-        "education": []
-      },
       "nanar-siravyan": {
         "name": "Нанар Сиравян",
         "position": "Office Manager & HR",
@@ -815,25 +753,6 @@
       }
     },
     "hy": {
-      "mikayel-sargsyan": {
-        "name": "Միքայել Սարգսյան",
-        "position": "Head of Tax & Finance",
-        "image": "https://wp.retrieve.am/wp-content/uploads/2026/06/IMG_2316-scaled.jpg",
-        "imageAlt": "",
-        "biography": "<div class=\"elementor-element elementor-element-b72c953 elementor-widget elementor-widget-text-editor\" data-id=\"b72c953\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n<div class=\"elementor-widget-container\">\n<p class=\"p1\">Mikayel Sargsyan is a tax and accounting professional specializing in business taxation, financial reporting, and advisory services for small and medium-sized businesses. He works closely with clients to improve tax compliance, optimize financial processes, and support strategic decision-making through accurate financial information.</p>\n</div>\n</div><p class=\"p1\">His experience includes corporate accounting, tax planning, bookkeeping oversight, financial statement preparation, and advisory services across a wide range of industries. Mikayel combines technical accounting knowledge with practical business insight to help organizations navigate complex financial and tax matters.</p>\n<p class=\"p1\">In addition to his tax and accounting work, he has extensive experience in audit and finance leadership roles, providing clients with a comprehensive understanding of financial operations and regulatory requirements.</p>",
-        "practiceAreas": [
-          "Accounting & Bookkeeping",
-          "Tax Compliance",
-          "Financial Reporting",
-          "Audit Support",
-          "Tax Filings",
-          "Management Reporting"
-        ],
-        "email": "mikayel.sargsyan@retrieve.am",
-        "phone": "+374 41 777 332",
-        "linkedin": "https://www.linkedin.com/company/retrievelegal/",
-        "education": []
-      },
       "nanar-siravyan": {
         "name": "Նանար Սիրավյան",
         "position": "Office Manager & HR",

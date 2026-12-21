@@ -34,7 +34,6 @@ export const aboutSchema: Record<string, object> = {
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/larisa-petrosyan#person", "name": "Larisa Petrosyan", "url": "https://www.retrieve.am/en/personnel/larisa-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/lilit-petrosyan#person", "name": "Lilit Petrosyan", "url": "https://www.retrieve.am/en/personnel/lilit-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/papin-karapetyan#person", "name": "Papin Karapetyan", "url": "https://www.retrieve.am/en/personnel/papin-karapetyan" },
-                    { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/mikayel-sargsyan#person", "name": "Mikayel Sargsyan", "url": "https://www.retrieve.am/en/personnel/mikayel-sargsyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/yeghishe-manukyan#person", "name": "Yeghishe Manukyan", "url": "https://www.retrieve.am/en/personnel/yeghishe-manukyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/nanar-siravyan#person", "name": "Nanar Siravyan", "url": "https://www.retrieve.am/en/personnel/nanar-siravyan" }
                 ]
@@ -80,7 +79,6 @@ export const aboutSchema: Record<string, object> = {
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/larisa-petrosyan#person", "name": "Лариса Петросян", "url": "https://www.retrieve.am/ru/personnel/larisa-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/lilit-petrosyan#person", "name": "Лилит Петросян", "url": "https://www.retrieve.am/ru/personnel/lilit-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/papin-karapetyan#person", "name": "Папин Карапетян", "url": "https://www.retrieve.am/ru/personnel/papin-karapetyan" },
-                    { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/mikayel-sargsyan#person", "name": "Микаел Саргсян", "url": "https://www.retrieve.am/ru/personnel/mikayel-sargsyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/yeghishe-manukyan#person", "name": "Егише Манукян", "url": "https://www.retrieve.am/ru/personnel/yeghishe-manukyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/nanar-siravyan#person", "name": "Нанар Сиравян", "url": "https://www.retrieve.am/ru/personnel/nanar-siravyan" }
                 ]
@@ -126,7 +124,6 @@ export const aboutSchema: Record<string, object> = {
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/larisa-petrosyan#person", "name": "Լարիսա Պետրոսյան", "url": "https://www.retrieve.am/hy/personnel/larisa-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/lilit-petrosyan#person", "name": "Լիլիթ Պետրոսյան", "url": "https://www.retrieve.am/hy/personnel/lilit-petrosyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/papin-karapetyan#person", "name": "Պապին Կարապետյան", "url": "https://www.retrieve.am/hy/personnel/papin-karapetyan" },
-                    { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/mikayel-sargsyan#person", "name": "Միքայել Սարգսյան", "url": "https://www.retrieve.am/hy/personnel/mikayel-sargsyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/yeghishe-manukyan#person", "name": "Եղիշե Մանուկյան", "url": "https://www.retrieve.am/hy/personnel/yeghishe-manukyan" },
                     { "@type": "Person", "@id": "https://www.retrieve.am/en/personnel/nanar-siravyan#person", "name": "Նանար Սիրավյան", "url": "https://www.retrieve.am/hy/personnel/nanar-siravyan" }
                 ]
