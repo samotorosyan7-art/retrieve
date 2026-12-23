@@ -1,5 +1,6 @@
 import { Mail, Phone, MapPin, Clock, Linkedin } from "lucide-react";
 import ContactForm from "./ContactForm";
+import { contactSchema } from "@/data/contact-schema";
 
 import { getYoastMetadata } from "@/lib/wordpress";
 import en from "@/locales/en/common.json";
@@ -46,8 +47,14 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
             href: null,
         },
     ];
+    const jsonLd = contactSchema[lang] ?? contactSchema.en;
+
     return (
         <div className="min-h-screen bg-[#F4F7FB]">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+            />
 
             {/* ── Hero strip ── */}
             <div className="relative bg-gradient-to-br from-[#003d7a] via-[#005CB9] to-[#0070db] overflow-hidden pt-44 pb-20">
